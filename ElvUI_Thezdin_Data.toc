@@ -1,0 +1,17 @@
+## Title: |cff1784d1ElvUI|r |cff858585P|r|cffa49d7fr|r|cffa59661o|r|cff8b7a42j|r|cffd6b43fe|r|cffd6af28c|r|cfff4c112t|r|cffe7b306H|r|cffe9b507o|r|cffe1b00ap|r|cfffdc507e|r|cffffc907s|r|cffffffff_Data|r
+
+## Notes: Thezdin's Profile data. 
+## Dependencies: ElvUI_Thezdin
+
+## DefaultState: enabled
+## Author: Thezdin
+## Version: 20250926
+
+## Interface: 110200
+## X-Required-ElvUI: 14.00
+
+## AddonCompartmentFunc: Thezdin_OnAddonCompartmentClick
+## IconTexture: Interface\AddOns\ElvUI_Thezdin\Media\Textures\Thezdin2025logo
+## Group: ElvUI
+
+Load.xml

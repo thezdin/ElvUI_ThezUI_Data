@@ -1,0 +1,33 @@
+local E, L, V, P, G = unpack(ElvUI)
+local Name, Private = ...
+
+local IsAddOnLoaded = IsAddOnLoaded
+
+-- Runs after successful profile import
+local function CallbackFunction(accepted)
+	if not accepted then return end
+
+	-- Handle Minimap icon
+	local LDBI = LibStub('LibDBIcon-1.0')
+	BigWigsIconDB.hide = true
+	LDBI:Hide('BigWigs')
+	Private:Print(L["BigWigs Profile has been set."])
+end
+
+-- BigWigs profiles
+function Thezdin_Data:Setup_BigWigs(layout)
+	if not E:IsAddOnEnabled('BigWigs') then
+		Private:Print('BigWigs ' .. L["is not installed or enabled."])
+		return
+	end
+
+	-- Profile names
+	local name = 'Thezdin'
+
+	-- Profile string
+	local profile_main =
+	'BW1:TDv3UTXXv4UyTARHBHjL1pjTsbUgWToxK0A1MuaHyyOvKYuY6hgsQyzFrbhU7ODN6D3z8mZkz2ljqb61ciVac9jGpbf8MGCrbwqG0hab0xaETViNzM9pkM9cQDNzoFNZ5783iR)hRwewiq(42ubrsOXIF)eCeli)Zd2Q3jTtTT2yZBIP8iuyXgd2T5X9A2jDjRp8ZMMbYU0qkxCXawcNfI3UT9F6Z)Rw6FDgeMywyl1p)f7o(Cmo2SIT(xh3HO8fShmehgsVCBB9EpDaLJI9XBR)6l0lTfh7z(wJ4wZYSHUyPKe7l(x140ezijgZp50EhU)XnhDonw2L8pW)UPkx8ugdZDrcC)rNJ8WsseUT9t)8TUrT5r0yQBaNgHd08XEGOhJIWx389moOOlrd1WPwlDnh3aKmyShrWcrdviT0yLuNymG0AJ950lpLDjI7jcgLiWexGQdU2nejeUkwRFHAuw4N2bfs8Jtx66OsdzMlnjw6rVm2WZRDLYc0V)LlZB98)FI(zz)wp)7wx)S8Gwp))UP65tylhnugqCBhMikPOR1q(nuIlEsZy)qIiy7hUt0q2kKyHef7IFjEOyVchLvV667OSrNdBUxp26vx)fvC2PAn0m2Rl8xVBCi(VI4laLeI4rZdN2toWgEyRvD9kXc2Mv34ezaM3ibsmOXfcRZqmuvxjIl16DAHEpKg7pV3vKrNANA)Hno8NZ(nv3UBa9YDcdBdbwmxeS4Mzga4Ibg60b7tIVh7bZzQ5zclYSQ49FKTA1LBr8W9iYqWHRhdepKvjltSFgW2q6JILBq4yxLX3dX9XYoD2)fT6XwwTTc6Qmxn1IouUhupC(5cSSoWY3ggnJLU9m1gVI4jdm4(1xxkC)BK43ViYTWe)aPoIi(AT87iyaODqaU9NKBrM0OPki2lp51eY1O8cOMVhu(Ci(CP1K8tPyOhx8Lccw9JPs6d7IIfpSd2pbsMa(2vLgqdvvihNenaSK(S1uI9t4J2Jvh3WeV2s)rxgYfi47pps7hFbaeoyAU9vAZJvyBG4mRcxuzT)5sgmJsUrTa08aScfi9Ri7RTUPKE19N0sVhhC0UsosIgCuZg7F6rqsIceOpbsahlxz1HYOsZ3eXU)SCZn3(MvQJkSE9kSGrsltAXCAPuGkwQkoWBrzyXP7RdOLnuz1xG1F0PTnkRayvC2I9r52zBo1DNysuJeUkLj22Kgxsz9gYWJqjskOcPHkYLthsvc33iKEDY7XHhc1CI6ZYdnLvHFC(X2baCxaW2ace3qS4UzLf5q0dAA(wafrgznNxLUTjzPuH4yFzWDnzZ5Pqn98X9NMBe3M9vYUhh)UeCS7W23bgL9fSnwqtAx0eHYQpldUzjqnWcKuXE4at2LXBN0R1(7(YSzG6nYYuSQg9pZG9xznsT2BO0OSTZDIUxsy4(vQAo7RSUYCG5RHnDcYACugNYj6UUOqS9vdqM0qX3mfE1b5(wyej0P(Gwp))ut9uFXxSvhTNYbcqGjDGLLLnpBjTbmkhvaLF4u9t1x(w9JgLISqLcZgCwm2SyOPnxv7dS)woV6PSLlM)wCzP1gXQo9WAJ)Wya8Io1BKE)0AxHZ1v)zxqeKbHyhe)qser(9xPhZRQes3(k87zgU7Z09sYvs6tMvGGkLiH13rDfJ(Jab0Ty8(vSAfhPdwOsv67OWOpxfVt440)MIB6khgINavm)DiPsx6YfMCH6tmxVZyaF6yZxA0B8Rh4NRwaS(PRNUwMDdFM(eNZjHHbtXvRRxL9GB5Qkc)EPpmiT(QtYVhMATFl7bfsEusOKWcjyUDjChrVq1qzascZdbNRGCF0uVSwfLzGJGRGHaT61NvdUtgKckoMgJR0YEqLoGQ8NjUvlsDuAeN(UFbyPtYaqFlhOqFvL3FwEujVnLLz9xV46Rm3531aMv6)8G0LGlnBD9GIUOD6sdjEM(o9mXR9GrRDzWDG3VXVS9DYoRIZwI9Gkow(iGnzFCozSW4HnN5ERrztgu5AawtDNRcNTAUFFbIeQiZkf4ReJVStLT0xUYrzjfbddD9evMpBTfmQQnlY3S0jwDHZRhs4esDFBGte1dBZ(OBBEfINomZiNlGuq8RZQvEPHJWEKKOjqnr5)4ZyOEk)R3Ocs)7vSgD6(WKbCSm9oVzSZj96DYr67ync(3I0Vy9mw9gyjylchy0NEO9wS6fTkYtxpxriP1Xtl2r5A6kcOEQZfQRGN(4F8'
+
+	-- Set profile
+	BigWigsAPI.RegisterProfile(Private.Name, profile_main, name, CallbackFunction)
+end

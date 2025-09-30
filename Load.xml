@@ -1,0 +1,8 @@
+<Ui xmlns='http://www.blizzard.com/wow/ui/'>
+	<Script file='Init.lua'/>
+	<Include file="Core\Core.xml"/>
+	<Include file="Profiles\Profiles.xml"/>
+	<Include file="Settings\Settings.xml"/>
+	<Script file='test.lua'/>
+
+</Ui>

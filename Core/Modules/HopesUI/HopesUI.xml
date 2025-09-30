@@ -1,0 +1,10 @@
+<Ui xmlns='http://www.blizzard.com/wow/ui/'>
+	<Script file='Core.lua'/>
+	<Script file='MiddleCircle.lua'/>
+	<Script file='CastBar.lua'/>
+	<Script file='Bottombar.lua'/>
+	<Script file='Combattimer.lua'/>
+	<Script file='Powerbar.lua'/>
+	<Script file='ClassBar.lua'/>
+	<Script file='Vigorbar.lua'/>
+</Ui>
